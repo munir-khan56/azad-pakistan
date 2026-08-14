@@ -1,23 +1,40 @@
 function Footer() {
-
   return (
-    <footer>
+    <footer className="footer">
 
-      <h2>
-        AZAD 🇵🇰
-      </h2>
+      <div className="footer-content">
 
-      <p>
-        Celebrating Pakistan's journey of freedom.
-      </p>
+        <div className="footer-flag">
+          🇵🇰
+        </div>
 
-      <p>
-        Made with ❤️ for Pakistan
-      </p>
+        <h2>
+          AZAD PAKISTAN
+        </h2>
 
-      <strong>
-        Pakistan Zindabad 🇵🇰
-      </strong>
+        <p className="footer-tagline">
+          Made with ❤️ for Pakistan
+        </p>
+
+        <div className="footer-divider"></div>
+
+        <p className="footer-credit">
+          Designed & Developed by
+        </p>
+
+        <h3>
+          Munir Zaman
+        </h3>
+
+        <p className="footer-message">
+          A small tribute to the country we call home.
+        </p>
+
+        <p className="footer-copy">
+          © 2026 Munir Zaman · Pakistan Zindabad 🇵🇰
+        </p>
+
+      </div>
 
     </footer>
   )
